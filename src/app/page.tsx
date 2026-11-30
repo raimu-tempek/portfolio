@@ -1,9 +1,10 @@
 import React from "react";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
-import ExperienceStatsSection from "@/components/ExperienceStatsSection";
+import AboutSection from "@/components/AboutSection";
 import WhatCanIDoSection from "@/components/WhatCanIDoSection";
 import ProjectGallerySection from "@/components/ProjectGallerySection";
+import CurrentlyCreating from "@/components/CurrentlyCreating";
 import ContactAndFooter from "@/components/ContactAndFooter";
 import Ribbons from "@/components/Ribbons";
 
@@ -33,11 +34,14 @@ export default function Home() {
         {/* Hero Section */}
         <HeroSection />
 
-        {/* Experience & Stats Section */}
-        <ExperienceStatsSection />
+        {/* About Section (FlipCard ID Card + Bio + Stats + Education) */}
+        <AboutSection />
 
         {/* What Can I Do Section */}
         <WhatCanIDoSection />
+
+        {/* Currently Creating — social/TikTok section */}
+        <CurrentlyCreating />
 
         {/* Project Gallery Section */}
         <ProjectGallerySection />
